@@ -2,11 +2,7 @@
 
 > **AI-powered mental wellness journaling — thoughtful responses powered by BERTopic, TF-IDF retrieval, and Llama 3.2.**
 
-**Maintainer:** Kuldeep
-
-> *Originally developed as "Tranquilo" during the nwPlus 2025 Hackathon at the University of British Columbia by Angus Lau, Parth Patel, Akshat Kalra, and Sai Pusuluri. Licensed under Apache-2.0. See [LICENSE](LICENSE).*
-
----
+**Maintainer:** Mayank
 
 ## Overview
 
@@ -266,15 +262,6 @@ curl -X POST http://127.0.0.1:8003/process \
 - **Ollama + Llama 3.2 requires ~4 GB RAM** and takes 10–30 s per response on CPU.
 - **No user accounts** — all data is local per machine.
 - **Single-user design** — not built for multi-tenant deployment.
-
----
-
-## License
-
-Apache License 2.0 — see [LICENSE](LICENSE).
-
-Original copyright (2025) Sai Pusuluri, Angus Lau, Akshat Kalra, Parth Patel.
-This is a derivative work maintained by **Kuldeep**, used under Apache-2.0 terms.
 
 ---
 
