@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+
+# Environment secrets — NEVER commit this file
+.env
+.env.local
+.env.production
+
+# OS / editor files
+.DS_Store
+*.swp
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Jupyter notebooks output
+*.ipynb_checkpoints/
+
+# Native modules (platform-specific)
+node_modules/@next/swc-darwin-arm64/next-swc.darwin-arm64.node
+
+# Local storage data written at runtime
+components/storage/
+storage/

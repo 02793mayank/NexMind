@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="96" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+
+  <!-- Neural network nodes -->
+  <!-- Layer 1 (left) -->
+  <circle cx="45" cy="80"  r="8" fill="#6366f1"/>
+  <circle cx="45" cy="120" r="8" fill="#6366f1"/>
+
+  <!-- Layer 2 (middle) -->
+  <circle cx="100" cy="60"  r="8" fill="#818cf8"/>
+  <circle cx="100" cy="100" r="10" fill="#a5b4fc"/>
+  <circle cx="100" cy="140" r="8" fill="#818cf8"/>
+
+  <!-- Layer 3 (right) -->
+  <circle cx="155" cy="80"  r="8" fill="#6366f1"/>
+  <circle cx="155" cy="120" r="8" fill="#6366f1"/>
+
+  <!-- Connections: Layer 1 → Layer 2 -->
+  <line x1="53" y1="80"  x2="92" y2="62"  stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+  <line x1="53" y1="80"  x2="92" y2="100" stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+  <line x1="53" y1="80"  x2="92" y2="138" stroke="#6366f1" stroke-width="1.5" opacity="0.4"/>
+  <line x1="53" y1="120" x2="92" y2="62"  stroke="#6366f1" stroke-width="1.5" opacity="0.4"/>
+  <line x1="53" y1="120" x2="92" y2="100" stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+  <line x1="53" y1="120" x2="92" y2="138" stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Connections: Layer 2 → Layer 3 -->
+  <line x1="108" y1="62"  x2="147" y2="80"  stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+  <line x1="108" y1="62"  x2="147" y2="120" stroke="#6366f1" stroke-width="1.5" opacity="0.4"/>
+  <line x1="110" y1="100" x2="147" y2="80"  stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+  <line x1="110" y1="100" x2="147" y2="120" stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+  <line x1="108" y1="138" x2="147" y2="80"  stroke="#6366f1" stroke-width="1.5" opacity="0.4"/>
+  <line x1="108" y1="138" x2="147" y2="120" stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Center glow -->
+  <circle cx="100" cy="100" r="10" fill="#a5b4fc" opacity="0.3"/>
+
+  <!-- Brand text -->
+  <text x="100" y="172" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#e2e8f0" letter-spacing="2">NexMind</text>
+</svg>
+
